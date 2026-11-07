@@ -10,6 +10,7 @@ Coursework for the Data Visualization course, organised by week.
 | 4 | Time series, proportions & hierarchies — nine charts broken upstream, windows and smoothers, pie vs bars, the e-commerce review figure | [`week4/`](week4/) |
 | 5 | Multivariate data & maps — nine charts broken by the encoding or the geography, bubble chart, parallel coordinates, normalized choropleth | [`week5/`](week5/) |
 | 6 | Class task: the integration checkpoint — audit and clean three grid files (eleven defects, decisions table), three charts, the normalized reliability figure for the board, real-data bonus | [`week6/`](week6/) |
+| 7 | The dashboard — audit four transit files (fourteen defects, decisions table), four charts, an interactive weekly view with its contract, the six-panel board screen with the punctuality reversal, real-data bonus on Ansett Airlines | [`week7/`](week7/) |
 
 Notebooks are committed with their outputs, so the charts are readable on GitHub without running anything.
 
@@ -45,6 +46,11 @@ jupyter notebook
 cd week6
 python selfcheck.py
 jupyter notebook
+
+# Week 7 (data already included; run Part A before Parts B, C and D)
+cd week7
+python selfcheck.py
+jupyter notebook
 ```
 
-Requires `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `jupyter`, `ipykernel`. Week 4 also needs `statsmodels` and `squarify`. Week 5 also needs `scikit-learn`.
+Requires `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `jupyter`, `ipykernel`. Week 4 also needs `statsmodels` and `squarify`. Week 5 also needs `scikit-learn`. Week 7 also needs `plotly` (and `pyreadr` for its bonus download).

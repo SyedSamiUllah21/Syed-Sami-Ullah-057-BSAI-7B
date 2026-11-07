@@ -1,0 +1,4 @@
+https://raw.githubusercontent.com/tidyverts/tsibbledata/master/data/ansett.rda
+downloaded 2026-11-07
+sha256 of ansett.rda: 221bb7e1f1fd23be4c6902a392869036f077590500ccbd1df3a309ed35f41020
+7407 rows x 5 columns (week_r_day = days since 1970-01-01, as stored by R; week_start = the same as a date)
