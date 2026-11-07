@@ -20,7 +20,17 @@ Panels 3 and 4 show the same eight numbers on purpose: the treemap answers *wher
 - **Window.** 7 days, because the cycle being removed is the weekly one (weekends run +35%), and a 7-day window holds each weekday exactly once (Part B.1). It is **centred** because this is a review of past weeks. A live dashboard would have to use trailing and say it lags 15 days at 31 (Part B.4). `min_periods=7`, so the trend breaks around each outage day.
 - **Aspect ratio.** Panel 1 is drawn at h/w 0.60. `banked_figsize` on the trend suggests 0.75; the figure is a 2×2 grid, so I accepted the slightly flatter panel and say so.
 
-**The window clause.** The window was fixed at 7 days before plotting, because the cycle being removed is weekly (Part B.1). The series is shown from its first recorded day; no start date was selected. A 28-day version is in the Part D appendix and does not change the direction (spring low on 25 May vs 14 May, rising since). Part B.5 shows the same series gives 34 rising and 26 falling framings, which is why none of these choices was made after looking. Symmetry test: if the 7-day line had hidden the June upturn, I would still have used it, because the reason for 7 is the weekly cycle and not the result.
+Every one of these was fixed before the trend was plotted; the ethics clause below says so on its own.
+
+## Ethics clause - the window I chose
+
+- The window was fixed at **7 days before plotting**, because the cycle being removed is weekly (weekends run +35%; Part B.1, `submission/partB_output.txt`).
+- The series is shown **from its first recorded day, 1 Apr 2024**; no start date was selected.
+- A **28-day version** is committed as `submission/partD_appendix_28day.png` (also `charts/partD_appendix_28day.png`) and **does not change the direction**: the spring low falls on 25 May vs 14 May 2025, and the series rises after it in both.
+
+Why this has to be said: Part B.5 runs the same unchanged series through 60 start × window combinations and gets **34 rising and 26 falling** trends (`submission/partB_output.txt`, Q5). A reader can't see the combinations I didn't draw, so I name them here.
+
+**Symmetry test:** would I have made the same choice if it had weakened my conclusion? Yes. The 7 comes from the weekly cycle, not from the result. If the 7-day line had hidden the June 2025 upturn I would still have drawn it and reported a flat spring.
 
 ## 3. Every row removed or changed
 

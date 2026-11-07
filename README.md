@@ -1,6 +1,8 @@
 # Data Visualization — BSAI-7B
 
-Coursework for the Data Visualization course, organised by week.
+**Syed Sami Ullah** · Roll No. 057 · BSAI · Section 7B
+
+Coursework for the Data Visualization course (CDB601220), organised by week.
 
 | Week | Topic | Folder |
 |---|---|---|
