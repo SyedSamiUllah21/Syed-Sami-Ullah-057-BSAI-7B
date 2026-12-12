@@ -1,0 +1,7 @@
+# Python 3.13.18 (any 3.9+ should work)
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+scipy==1.18.1        # Task C (clustering order of the heatmap), edalib.distance_fidelity()
+scikit-learn==1.9.1  # Task D1 check and Task E (Tasks A-C and D2/D3 run without it)
+# the course toolkits vizlib.py, geolib.py, edalib.py (unchanged) and data/ must sit one folder up
